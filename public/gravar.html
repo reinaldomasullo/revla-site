@@ -502,9 +502,12 @@ Quer saber se vale a pena para você? Me chama no WhatsApp.</textarea>
       if (flut.url) URL.revokeObjectURL(flut.url);
       flut.url = URL.createObjectURL(blob);
       if (!flut.v) {
+        // O Chrome do Android passou a não mostrar a janela flutuante de um vídeo escondido ou minúsculo
+        // (antes era 2 px e quase transparente). Agora a prévia fica visível logo abaixo do botão.
         flut.v = document.createElement("video"); flut.v.muted = false; flut.v.volume = 1; flut.v.playsInline = true;
-        flut.v.style.cssText = "position:fixed;left:0;bottom:0;width:2px;height:2px;opacity:0.01;pointer-events:none";
-        document.body.appendChild(flut.v);
+        flut.v.setAttribute("playsinline", ""); flut.v.disablePictureInPicture = false;
+        flut.v.style.cssText = "display:block;width:100%;max-width:480px;aspect-ratio:16/9;margin:10px 0;border-radius:10px;background:#000";
+        var dica = $("flutuante-dica"); dica.parentNode.insertBefore(flut.v, dica.nextSibling);
       }
       flut.v.src = flut.url;
       await new Promise(function (ok) { flut.v.onloadeddata = ok; flut.v.load(); });
@@ -522,7 +525,16 @@ Quer saber se vale a pena para você? Me chama no WhatsApp.</textarea>
     try {
       var v = flut.v;
       v.pause(); v.currentTime = 0;
+      var saiuLogo = false;
+      var aoSair = function () { saiuLogo = true; };
+      v.addEventListener("leavepictureinpicture", aoSair, { once: true });
       await v.requestPictureInPicture();
+      setTimeout(function () {
+        v.removeEventListener("leavepictureinpicture", aoSair);
+        if (saiuLogo || document.pictureInPictureElement !== v) {
+          aviso.textContent = "O celular não manteve a janela flutuante aberta. Toque em \"Abrir janela flutuante\" de novo; se continuar, use o botão amarelo \"Abrir câmera e teleprompter\" e me mande um print desta mensagem.";
+        }
+      }, 1500);
       if ("mediaSession" in navigator) {
         try { navigator.mediaSession.metadata = new MediaMetadata({ title: "Teleprompter Revla" }); } catch (e) {}
         var ms = navigator.mediaSession;
