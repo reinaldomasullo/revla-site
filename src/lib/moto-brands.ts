@@ -681,16 +681,17 @@ export const motoBrands: MotoBrand[] = [
     faqEspecifica: {
       question: "Por que fazer consórcio em vez de financiar uma Shineray direto na revenda?",
       answer:
-        "Porque no consórcio você paga só a taxa de administração, sem juros — o que normalmente resulta num custo total menor que o financiamento, mesmo em modelos de entrada. A contrapartida é que você precisa aguardar a contemplação (por sorteio ou lance) para receber a carta de crédito.",
+        "Porque no consórcio você paga taxa de administração e fundo de reserva, sem juros — o que normalmente resulta num custo total menor que o financiamento, mesmo em modelos de entrada. A contrapartida é que você precisa aguardar a contemplação (por sorteio ou lance) para receber a carta de crédito.",
     },
     // Conteúdo próprio (10/11/2026). Fonte da linha: Motonline, 19/02/2026 (Shineray: 33 modelos). Sem valores.
-    metaTitle: "Consórcio de Moto Shineray: Como Funciona",
-    metaDescription: "Consórcio de moto Shineray: como funciona, modelos de 125 a 250 cc, o que comparar com o financiamento e simulação sem compromisso com a Revla.",
-    h1: "Consórcio de moto Shineray: como funciona e como simular",
-    heroDescription: "A Shineray tem motos de 125 a 250 cc, scooters e modelos elétricos. Veja como o consórcio funciona para uma moto de entrada e peça uma simulação sem compromisso.",
+    metaTitle: "Consórcio Shineray: simulação e modelos",
+    metaDescription: "Consórcio Shineray sem juros, com taxa de administração: veja modelos de 125 a 250 cc, como a parcela é formada e peça uma simulação sem compromisso.",
+    h1: "Consórcio Shineray: simulação, modelos e como funciona",
+    heroDescription: "Para simular o consórcio de uma moto Shineray, informe o modelo e a parcela que cabe no seu orçamento. A Revla apresenta o valor da carta, o prazo e a parcela, sem compromisso.",
     eyebrow: "Consórcio de moto Shineray · moto de entrada, sem juros",
     comoFuncionaTitulo: "Consórcio para Shineray: moto de entrada e custo total",
     comoFuncionaParagrafos: [
+      "Não há juros: a parcela reúne o valor da carta, a taxa de administração e o fundo de reserva. A moto é liberada após a contemplação, por sorteio ou lance.",
       "A Shineray se firmou no Brasil com motos, scooters e veículos elétricos de preço acessível, segundo o Motonline. Em motos de entrada, a diferença entre juros e taxa de administração pode ser decisiva, e é aí que o consórcio entra como alternativa ao financiamento.",
       "Dentro do valor da carta, o consorciado escolhe o modelo Shineray que melhor lhe convier, desde que a carta cubra o preço. Depois da contemplação, a compra é feita em uma concessionária Shineray autorizada."
     ],

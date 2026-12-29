@@ -5737,12 +5737,12 @@ export const posts: Post[] = [
   },
   {
     slug: "seguro-celular-vale-a-pena-o-que-cobre",
-    title: "Seguro celular cobre roubo e furto? Veja o que cobre",
+    title: "Seguro para celular roubado: o que cobre e como acionar",
     description:
-      "Entenda o que o seguro celular cobre, quanto costuma custar e quando vale a pena contratar proteção contra roubo, furto e quebra de tela.",
+      "O seguro para celular costuma cobrir roubo e furto qualificado; furto simples, só em alguns planos. Veja como agir após o roubo e acionar o seguro.",
     category: "Seguros",
     date: "2026-09-25",
-    updated: "2026-11-10",
+    updated: "2026-12-29",
     coverImage: {
       src: "/images/blog/seguro-celular-vale-a-pena-capa.jpg",
       alt: "Pessoa segurando um smartphone com a tela protegida, representando a contratação de um seguro celular",
@@ -5752,7 +5752,7 @@ export const posts: Post[] = [
     content: [
       {
         type: "p",
-        text: "Sim, o seguro celular costuma cobrir roubo e furto qualificado, e o furto simples costuma ficar de fora. A cobertura exata depende da apólice contratada, por isso confira se ela inclui roubo, furto qualificado, quebra de tela e danos por líquido antes de contratar.",
+        text: "O seguro para celular costuma cobrir roubo e furto qualificado, desde que contratado antes da ocorrência. O furto simples, quando o celular some sem vestígio, só é coberto em alguns planos, como o da Pier. Se o aparelho já foi roubado e tinha seguro, registre o boletim de ocorrência, bloqueie o IMEI na operadora e avise a seguradora.",
       },
       {
         type: "p",
@@ -7083,8 +7083,8 @@ export const posts: Post[] = [
   },
   {
     "slug": "seguro-pier-celular-e-auto-o-que-cobre-e-como-funciona",
-    "title": "Seguro Pier: o que cobre no celular e no auto",
-    "description": "Seguro Pier para celular e para carro: o que cobre, o que não cobre, como funciona a Tabela PIPE e o que pesa na hora de contratar via corretor.",
+    "title": "Pier Seguros: o que cobre no celular e no carro",
+    "description": "Seguro Pier explicado pela Revla, corretora parceira: o que cobre no celular e no carro, o que fica de fora e como pedir uma cotação.",
     "category": "Seguros",
     "coverImage": {
       "src": "/images/blog/seguro-pier-celular-e-auto-o-que-cobre-e-como-funciona-capa.jpg",
@@ -7093,6 +7093,7 @@ export const posts: Post[] = [
       "height": 630
     },
     "date": "2026-11-15",
+    "updated": "2026-12-29",
     "content": [
       {
         "type": "p",

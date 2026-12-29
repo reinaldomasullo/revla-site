@@ -45,6 +45,9 @@ const GEO_AEO_20SET_SLUGS = new Set(["vida", "auto", "residencial", "viagem"]);
 const ARTIGOS_15NOV_LAST_MODIFIED = new Date("2026-11-15");
 const SEGUROS_PIER_SLUGS = new Set(["celular", "auto"]);
 
+// 29/12: novo título, descrição e abertura da página da Shineray.
+const SHINERAY_LAST_MODIFIED = new Date("2026-12-29");
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     "",
@@ -163,7 +166,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const motoBrandRoutes = motoBrands.map((brand) => ({
     url: `${siteConfig.url}/consorcios/motos/${brand.slug}`,
-    lastModified: STRATEGY1_LAST_MODIFIED,
+    lastModified: brand.slug === "shineray" ? SHINERAY_LAST_MODIFIED : STRATEGY1_LAST_MODIFIED,
     changeFrequency: "weekly" as const,
     priority: 0.6,
   }));
